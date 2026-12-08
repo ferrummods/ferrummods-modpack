@@ -50,7 +50,7 @@ highContrast:false
 narratorHotkey:true
 resourcePacks:["fabric"]
 incompatibleResourcePacks:[]
-lastServer:100.99.11.63
+lastServer:100.68.82.7
 lang:ru_ru
 chatVisibility:0
 chatOpacity:1.0
@@ -123,6 +123,10 @@ key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
 key_key.modernfix.config:key.keyboard.unknown
+key_iris.keybind.reload:key.keyboard.r
+key_iris.keybind.toggleShaders:key.keyboard.k
+key_iris.keybind.shaderPackSelection:key.keyboard.o
+key_iris.keybind.wireframe:key.keyboard.unknown
 key_key.exposure.camera_controls:key.keyboard.unknown
 key_create_tweaked_controllers.keybind.mouse_focus:key.keyboard.left.alt
 key_create_tweaked_controllers.keybind.mouse_reset:key.keyboard.r
