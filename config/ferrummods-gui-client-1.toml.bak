@@ -1,0 +1,10 @@
+#Draw the title buttons with perspective. The scene and browser transitions are always available.
+mainMenu3D = true
+#Use the selected Iris shaderpack in the 3D menu only. Applies to singleplayer and multiplayer worlds.
+menuOnlyShaders = true
+#Show the signed-in player's name above the character in the menu scene.
+showPlayerName = false
+#Size of the main menu buttons and their labels relative to the Minecraft GUI scale.
+# Default: 1.0
+# Range: 0.75 ~ 1.75
+buttonScale = 0.9
