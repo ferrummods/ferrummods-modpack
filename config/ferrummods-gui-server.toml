@@ -1,0 +1,5 @@
+[teamSpawns]
+	#Blue team's Overworld spawn. Use three block coordinates "x y z", or "auto".
+	blue = "auto"
+	#Red team's Overworld spawn. Use three block coordinates "x y z", or "auto".
+	red = "auto"
